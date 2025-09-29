@@ -1,0 +1,6 @@
+husbands = int(input('Сколько мужей вы встретили, направляясь в Сент-Айвс?\n'))
+wives = husbands * int(input('Сколько жен было у каждого из этих мужей?\n'))
+bags = wives * int(input('Сколько мешков было у каждой из этих жен?\n'))
+cats = bags * int(input('Сколько кошек было в каждом из этих мешков?\n'))
+kittens = cats * int(input('Сколько котят было у каждой из этих кошек?\n'))
+print(husbands + wives + cats + kittens)
